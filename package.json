@@ -1,0 +1,26 @@
+{
+  "name": "crossfit-squat-judge",
+  "version": "0.1.0",
+  "private": true,
+  "description": "App web de demostración del juez de sentadillas de CrossFit en tiempo real (TFG)",
+  "scripts": {
+    "predev": "node scripts/copy-wasm.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/copy-wasm.mjs",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^0.10.18",
+    "next": "^15.1.6",
+    "onnxruntime-web": "^1.20.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.7.0"
+  }
+}

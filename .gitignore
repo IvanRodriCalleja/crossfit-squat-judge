@@ -1,0 +1,19 @@
+# Dependencias y build de Next.js
+node_modules/
+.next/
+out/
+
+# WASM copiado desde node_modules por scripts/copy-wasm.mjs (regenerable)
+public/ort/
+public/mediapipe/
+
+# Sistema / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Nota: public/model/ (tcn.onnx, meta.json, pose_landmarker_full.task) SÍ se versiona
+# para que la app funcione tras clonar.
+
+# Vídeo de demostración (servido en /app_demo.mp4)
+!public/app_demo.mp4
